@@ -135,8 +135,7 @@ export function Footer() {
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-brand-border pt-6 sm:flex-row">
           <p className="text-xs text-foreground/60">
-            © {new Date().getFullYear()} Palm &amp; Pillar Initiative. All
-            rights reserved.
+              © 2026 Palm &amp; Pillar Initiative. All rights reserved.
           </p>
           <p className="text-xs text-foreground/60">
             A faith-inspired Public Benefits Organization in Kenya.
