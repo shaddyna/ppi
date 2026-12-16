@@ -29,21 +29,78 @@
 // }
 
 
+// import type { Metadata } from "next";
+// import { Geist, Geist_Mono } from "next/font/google";
+// import "./globals.css";
+// import { ThemeProvider } from "@/components/providers/ThemeProvider";
+// import { Navbar } from "@/components/layout/Navbar";
+// import { Footer } from "@/components/layout/Footer";
+
+// const geistSans = Geist({
+//   variable: "--font-geist-sans",
+//   subsets: ["latin"],
+// });
+
+// const geistMono = Geist_Mono({
+//   variable: "--font-geist-mono",
+//   subsets: ["latin"],
+// });
+
+// export const metadata: Metadata = {
+//   title: {
+//     default: "Palm & Pillar Initiative | Empowering Women & Youth in Kenya",
+//     template: "%s | Palm & Pillar Initiative",
+//   },
+//   description:
+//     "A faith-inspired non-profit empowering women and youth in Kenya through spiritual grounding, financial stewardship, ethical leadership, and socio-economic development.",
+//   keywords: [
+//     "Palm and Pillar Initiative",
+//     "women empowerment Kenya",
+//     "youth empowerment",
+//     "financial stewardship",
+//     "NGO Kenya",
+//     "faith-based organization",
+//   ],
+// };
+
+// export default function RootLayout({
+//   children,
+// }: Readonly<{
+//   children: React.ReactNode;
+// }>) {
+//   return (
+//     <html lang="en" suppressHydrationWarning>
+//       <body
+//         className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased`}
+//       >
+//         <ThemeProvider>
+//           <Navbar />
+//           <main className="pt-16">{children}</main>
+//           <Footer />
+//         </ThemeProvider>
+//       </body>
+//     </html>
+//   );
+// }
+
+
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Manrope, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/ThemeProvider";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const manrope = Manrope({
+  variable: "--font-manrope",
   subsets: ["latin"],
+  display: "swap",
 });
 
 const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
+  display: "swap",
 });
 
 export const metadata: Metadata = {
@@ -71,7 +128,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${geistSans.variable} ${geistMono.variable} min-h-screen antialiased`}
+        className={`${manrope.variable} ${geistMono.variable} min-h-screen antialiased`}
       >
         <ThemeProvider>
           <Navbar />
